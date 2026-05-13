@@ -1,0 +1,9 @@
+---
+name: STAR-CCM+
+category: Interactive Apps
+subcategory: Desktop Applications
+role: batch_connect
+description: |
+  Launch a [STAR-CCM+] GUI through a VNC session.
+
+  [STAR-CCM+]: https://plm.sw.siemens.com/en-US/simcenter/fluids-thermal-simulation/star-ccm/
