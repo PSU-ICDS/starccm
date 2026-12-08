@@ -37,9 +37,6 @@ APP_EXIT_CODE=${PIPESTATUS[0]}
 { set +x; } 2>/dev/null
 
 if [[ ${APP_EXIT_CODE} -ne 0 ]]; then
-cat | xmessage -file - -center <<- EOL
-Exited with non-zero status (${APP_EXIT_CODE}):
-
-$(cat "<%= session.staged_root.join("run.log") %>")
-EOL
+  echo "Application exited with status ${APP_EXIT_CODE}"
+  cat "<%= session.staged_root.join("run.log") %>"
 fi
